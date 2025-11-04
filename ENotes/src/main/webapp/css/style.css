@@ -1,0 +1,18 @@
+.bg-custom {
+	background-color: #0d47a1;
+}
+
+.navbar .nav-item .nav-link {
+	font-size: 20px;
+	color: white;
+}
+
+.navbar-custom .nav-item:hover .nav-link {
+	background: white;
+	color: black;
+	border-radius: 10px;
+}
+.div-color{
+	background-image: linear-gradient(to right top, #ffa411, #faa311, #f5a211, #f0a012, #eb9f12);
+	height: 610px;
+}
